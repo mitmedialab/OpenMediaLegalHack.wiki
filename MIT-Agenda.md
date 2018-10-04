@@ -1,18 +1,26 @@
 October 28, 2018
 
-## 9AM Convene
+## 9AM Convene and Registration
 
-## 10AM 
+## 10AM Activities Start
 
-## 11AM
+* Teams Start Hacking (in Atrium)
+* First Learning Session (in BCA)
 
 ## 12PM Lunch
 
-## 1PM 
+## 1PM Activities Resume
 
-## 3PM
+* Teams Continue Hacking
+* Second Learning Session 
 
-## 4PM
+## 3:30PM
+
+* Hacking Teams Present
+
+## 4:30PM 
+
+* Facilitated Discussion 
 
 ## 5PM Wrap Up
 
