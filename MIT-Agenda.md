@@ -1,6 +1,10 @@
 October 28, 2018
 
+Venue: MIT Media Lab, 20 Ames Street, 3rd Floor Atrium, Cambridge MA, 02139
+
 ## 9AM Convene and Registration
+
+## 9:30AM Team and Discussion Group Formation
 
 ## 10AM Activities Start
 
