@@ -1,6 +1,9 @@
-October 28, 2018
+# MIT Open Music Legal Hackathon Agenda
+* **Date:** October 28, 2018**
+* **Venue:** MIT Media Lab, 20 Ames Street, 3rd Floor Atrium, Cambridge MA, 02139**
+* **Event Site:** [http://legalhackathon.org](http://legalhackathon.org)
 
-Venue: MIT Media Lab, 20 Ames Street, 3rd Floor Atrium, Cambridge MA, 02139
+--------------
 
 ## 9AM Convene and Registration
 
@@ -26,6 +29,6 @@ Venue: MIT Media Lab, 20 Ames Street, 3rd Floor Atrium, Cambridge MA, 02139
 
 * Facilitated Discussion 
 
-## 5PM Wrap Up
+## 5PM Review and Wrap Up
 
 ## 5:30PM Close
