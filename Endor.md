@@ -4,15 +4,17 @@ Please download the shell script to execute in order to download the docker imag
 
 **To kickstart the process, please:**
 
-1. unzip
-2. execute ./endor_docker/run.sh
-3. find the results under output/../../../all_scores.csv
+1. Unzip
+2. Modify ./input/input/kernel.csv file to match your needs (instructions will be shared closer to the event)
+3. Execute ./endor_docker/run.sh
+4. Find the results under output/../../../all_scores.csv
 
 
-The data is being uploaded to a public S3 bucket during the next few days, we successfully ran prediction on top of it using the local scorer.
+The hackathon data can be found in the following public S3 bucket, especially generated for this hackathon purposes:
+https://s3.amazonaws.com/endor-hackathon/
 
 
-The public bucket will be shared soon, and will enable each hackathon participator to enjoy insightful and interesting prediction on top of music data and trends.
+This data enables each hackathon participator to enjoy insightful and interesting prediction on top of music data and trends.
 
 
 More technical documentation and instructions regarding tweaking and usage of the scorer will be delivered for the hackathon, after which we will release the git repo to the public.
