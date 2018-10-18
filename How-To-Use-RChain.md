@@ -1,8 +1,6 @@
 ## Tool Page for RChain: [https://www.rchain.coop](https://www.rchain.coop)
 
-Dazza Greenwood explores Rsong with Kayvan Kazeminejad, Software Development Engineer and several others from the RChain Cooperative
-
-**How-To Video for Hackathon Participants: [https://youtu.be/n9d_VYikg7M](https://youtu.be/n9d_VYikg7M)**
+**Dazza Greenwood explores Rsong with Kayvan Kazeminejad, Software Development Engineer and several others from the RChain Cooperative in this "How-To" Video for Hackathon participants: [https://youtu.be/n9d_VYikg7M](https://youtu.be/n9d_VYikg7M)**
 
 > Learn about the robust and scalable [RSong architecture](https://youtu.be/JArg94k1Xfw?t=2204) as Kayvan explains how the immersive audio data is being moved on-chain to run on RNode. 
 
