@@ -1,9 +1,7 @@
 # MIT Open Music Legal Hackathon
-## Hackers’ Handbook
 
-*Sunday, October 28, 2018 at 9:00am EST*
-
-*www.legalhackathon.org* 
+## Sunday, October 28, 2018 at 9:00am EST
+## www.legalhackathon.org 
 
 At the MIT hackathon, participants will get hands-on exposure to Endor’s proprietary Social Physics technology. To analyze big data from the music industry and generate new insights, participants will use part of Endor’s technology—creating new predictions based on Last.fm consumer behavior.  
 
@@ -81,13 +79,13 @@ After re-running the bash script and opening the docker image’s folder, look f
 ### Use Cases 
 ------
 
-####EXAMPLE (A):
+#### EXAMPLE (A):
 
 **Catalysts - Using Social Physics technology on the application layer**
 
 FakeLabels.com is interested in tracking fraudulent music labels who pretend to distribute new artists’ music, thereby scamming artists into paying service fees. Using real-time data of fraudulent behavior, FakeLabels.com can use Endor’s automated predictions engine to predict other population clusters who may be prone to displaying similar fraudulent behavior. Leveraging blockchain infrastructure for the use of predictive analytics, FakeLabels.com allows music industry peers to share big data across the platform.
 
-####EXAMPLE (B):
+#### EXAMPLE (B):
 
 **Developers - Using Social Physics technology on the scorers layer**
 
