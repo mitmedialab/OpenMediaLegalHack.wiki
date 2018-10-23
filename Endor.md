@@ -39,7 +39,7 @@ Use this file to make modifications which reflect the prediction you plan to gen
 
 `./output/[DATE]/all_scores.csv`
 
-After re-running the bash script and opening the docker image’s folder, look for the all_scores.csv file to view results. You will see probabilities attached to IDs, predicting the likelihood of these IDs to exhibit behavior X. 
+After re-running the bash script and opening the docker image’s folder, look for the ./output/[DATE]/all_scores.csv file to view results. You will see probabilities attached to IDs, predicting the likelihood of these IDs to exhibit expected behavior X. 
 
 ### Additional Guidelines
 ------
