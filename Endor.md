@@ -27,7 +27,7 @@ Open your device’s Terminal to run the bash script. Upon running the script, a
 
 `https://s3.amazonaws.com/endor-hackathon/`
 
-This s3 bucket houses consumer data from Last.fm. Review the data to come up with questions suitable to base predictions off of. Read the Additional Guidelines section below to help with this step.
+This s3 bucket houses consumer data from Last.fm. Review the data to come up with questions suitable to base predictions off of. Read the Additional Guidelines section below.
 
 **(5) Open the CSV file located in the folder from the bash script:** 
 
