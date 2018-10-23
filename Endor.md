@@ -63,8 +63,8 @@ After re-running the bash script and opening the docker image’s folder, look f
 ------
 
 1. **Social Sphere:** All data. In our case, this is all of Last.fm’s data available in the public s3 bucket.
-2. **Universe:** A subset of the population for which you are predicting the likelihood of certain behavior.
-3. **White:** Another subset of the population which already displays that same behavior.* 
+2. **Universe:** A subset of the population for which you are predicting the likelihood of behavior X.
+3. **White:** Another subset of the population which already displays that same behavior. 
 4. **Ground:** The final population subset which is (most) likely to display that same behavior. 
 5. **Kernel:** A table which contains Universe, White and Ground data. In our case, this is the CSV file.
 
