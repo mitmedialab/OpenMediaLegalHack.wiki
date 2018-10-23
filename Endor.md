@@ -21,25 +21,25 @@ Any OS which is UNIX based.
 
 `bash <(curl -s https://raw.githubusercontent.com/AthenaWisdom/standalone_scorer/master/bin/run.sh)`
 
-Open your local device’s Terminal to run the bash script. Upon running the script, a docker image will be downloaded with a folder containing files. One of these files is a CSV file which you will work on.
+Open your device’s Terminal to run the bash script. Upon running the script, a docker image will be downloaded with a folder containing files. One of these files is a CSV file which you will work on.
 
 **(4) Retrieve data from the following public s3 bucket:** 
 
 `https://s3.amazonaws.com/endor-hackathon/`
 
-This s3 bucket houses consumer data from Last.fm. Review the data to come up with questions which are suitable to base predictions off of. Read the Additional Guidelines section below to help with this step.
+This s3 bucket houses consumer data from Last.fm. Review the data to come up with questions suitable to base predictions off of. Read the Additional Guidelines section below to help with this step.
 
 **(5) Open the CSV file located in the folder from the bash script:** 
 
 `./input/input/kernel.csv`
 
-Use this file to make modifications which reflect the prediction you are expecting to generate. You can modify this file by using modification tools such as Excel, SQL and R (or you can do so manually).
+Use this file to make modifications which reflect the prediction you plan to generate. Modify this file by using modification tools such as Excel, SQL and R (or you can do so manually).
 
 **(6) Re-run the bash script on your local device:**
 
 `./output/[DATE]/all_scores.csv`
 
-After re-running the bash script and opening the docker image’s folder, look for the file above to view results. You will see probabilities attached to IDs, predicting the likelihood of IDs to exhibit behavior X. 
+After re-running the bash script and opening the docker image’s folder, look for the all_scores.csv file to view results. You will see probabilities attached to IDs, predicting the likelihood of these IDs to exhibit behavior X. 
 
 ### Additional Guidelines
 ------
@@ -47,7 +47,7 @@ After re-running the bash script and opening the docker image’s folder, look f
 1. Review Last.fm’s consumer data (located in the public s3 bucket) in great detail. The better you understand the data, the more interesting questions you will be able to design.
 
 
-2. Once you have read the data in detail, take the time to pen down a couple of future oriented questions about Last.fm’s music consumers. Center questions on the format “Who is likely to X?” 
+2. Once you have read the data, take the time to pen down future oriented questions about Last.fm’s music consumers. Center questions on the format “Who is likely to X?” 
 
 
 3. Pick a question to start with. Identify which data from Last.fm’s consumer data is relevant to that question. Note down the data so that you can easily trace it in the CSV file. 
