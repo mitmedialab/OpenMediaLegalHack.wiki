@@ -2,6 +2,7 @@
 ## Hackers’ Handbook
 
 *Sunday, October 28, 2018 at 9:00am EST*
+
 *www.legalhackathon.org* 
 
 At the MIT hackathon, participants will get hands-on exposure to Endor’s proprietary Social Physics technology. To analyze big data from the music industry and generate new insights, participants will use part of Endor’s technology—creating new predictions based on Last.fm consumer behavior.  
@@ -43,7 +44,7 @@ Use this file to make modifications which reflect the prediction you are expecti
 
 After re-running the bash script and opening the docker image’s folder, look for the file above to view results. You will see probabilities attached to IDs, predicting the likelihood of IDs to exhibit behavior X. 
 
-###Additional Guidelines
+### Additional Guidelines
 ------
 
 1. Review Last.fm’s consumer data (located in the public s3 bucket) in great detail. The better you understand the data, the more interesting questions you will be able to design.
@@ -61,7 +62,7 @@ After re-running the bash script and opening the docker image’s folder, look f
 
 5. Modify the CSV file in the following three columns: Universe, White, Ground. Modify these columns for the population IDs that you have identified from Last.fm’s consumer data. 
 
-###Glossary of Terms 
+### Glossary of Terms 
 ------
 
 1. **Social Sphere:** All data. In our case, this is all of Last.fm’s data available in the public s3 bucket.
@@ -77,7 +78,7 @@ After re-running the bash script and opening the docker image’s folder, look f
 
 
 
-###Use Cases 
+### Use Cases 
 ------
 
 ####EXAMPLE (A):
