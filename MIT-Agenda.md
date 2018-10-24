@@ -5,30 +5,54 @@
 
 --------------
 
-## 9AM Convene and Registration
+> The exact timing of hacking projects, small group discussions and learning sessions are approximate and will occur based on the flow of the day.
 
-## 9:30AM Team and Discussion Group Formation
+## 8:45AM - Doors Open
 
-## 10AM Activities Start
+## 9:00AM - Convene and Registration
 
-* Teams Start Hacking (in Atrium)
-* First Learning Session (in BCA)
+* Welcome and Opening Remarks
+* Overview of the Day
 
-## 12PM Lunch
+## 9:30AM - Team Formation
 
-## 1PM Activities Resume
+* Interested Participants Pitch Hacking Team Project
+* Interested Participants Pitch Breakout Discussion Group Topics
 
-* Teams Continue Hacking
-* Second Learning Session 
+## 10:00AM Small Group Activities Start
 
-## 3:30PM
+* **Team Time** (in Atrium)
+  - Hackathon Teams Work on Open Source Projects Related to Hackathon Themes
+  - Hackathon Small Group "Beakout" Discussions Related to Hackathon Themes
 
-* Hacking Teams Present
+* **Learning Session I** (in the Human Dynamics Lab)
+  - Stav Grinshpon, [Endor](https://www.endor.com) Co-founder & Chief Product Officer on "AUTOMATED PREDICTIONS
+ON ENCRYPTED DATA IN THE CONTEXT OF DIGITAL MUSIC"
 
-## 4:30PM 
+## 12:00PM - Lunch
 
-* Facilitated Discussion 
+* Pizza!  Pizza!! PIZZA!!!
 
-## 5PM Review and Wrap Up
+## 1:00PM - Activities Resume
 
-## 5:30PM Close
+  - Teams Continue Work on Open Source Projects Related to Hackathon Themes
+  - Continuing and New Small Group Breakout Discussions Related to Hackathon Themes
+
+* **Learning Session II** (in the Human Dynamics Lab)
+ - George Howard and/or Panos Panay of the Open Music Initiative on challenge of "CREATING AN OPEN-SOURCE PROTOCOL FOR THE UNIFORM IDENTIFICATION OF MUSIC RIGHTS HOLDERS AND CREATORS"
+
+## 3:30PM - Small Group Presentations 
+
+  - Hacking Teams Present Their Open Source Projects 
+  - Breakout Discussions Groups Present Their Ideas
+  - Learning Sessions Report Out on Key Topics and Ideas
+
+## 4:30PM - Discussion Forum
+
+* Facilitated Discussion With All Participants
+
+## 5:15PM - Review and Wrap Up
+
+* Synthesize the key themes/topics and new ideas/projects/questions identified during the hackathon and potential next steps.
+
+## 5:30PM  - Close of Day
