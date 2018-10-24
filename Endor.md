@@ -9,6 +9,8 @@ Last.fm has kindly provided us with real-time consumer data. Participants will r
 ### Instructions
 ------
 
+*Important: Please follow the instructions below as they have been updated since distributing the following demo: https://www.youtube.com/watch?v=LpUv1cIB9hw*
+
 **(1) Verify you have the following Operating System:** 
 
 Any OS which is UNIX based. 
