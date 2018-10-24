@@ -26,8 +26,7 @@
   - Hackathon Small Group "Beakout" Discussions Related to Hackathon Themes
 
 * **Learning Session I** (in the Human Dynamics Lab)
-  - Stav Grinshpon, [Endor](https://www.endor.com) Co-founder & Chief Product Officer on 
-> "AUTOMATED PREDICTIONS ON ENCRYPTED DATA IN THE CONTEXT OF DIGITAL MUSIC"
+  - Stav Grinshpon, [Endor](https://www.endor.com) Co-founder & Chief Product Officer on **"AUTOMATED PREDICTIONS ON ENCRYPTED DATA IN THE CONTEXT OF DIGITAL MUSIC"**
 
 ## 12:00PM - Lunch
 
@@ -35,18 +34,18 @@
 
 ## 1:00PM - Activities Resume
 
+* **Team Time** (in Atrium)
   - Teams Continue Work on Open Source Projects Related to Hackathon Themes
   - Continuing and New Small Group Breakout Discussions Related to Hackathon Themes
 
 * **Learning Session II** (in the Human Dynamics Lab)
- - George Howard and/or Panos Panay of the [Open Music Initiative](http://open-music.org) on challenge of:
-> "CREATING AN OPEN-SOURCE PROTOCOL FOR THE UNIFORM IDENTIFICATION OF MUSIC RIGHTS HOLDERS AND CREATORS"
+ - George Howard and/or Panos Panay of the [Open Music Initiative](http://open-music.org) on challenge of **"CREATING AN OPEN-SOURCE PROTOCOL FOR THE UNIFORM IDENTIFICATION OF MUSIC RIGHTS HOLDERS AND CREATORS"**
 
 ## 3:30PM - Small Group Presentations 
 
-  - Hacking Teams Present Their Open Source Projects 
-  - Breakout Discussions Groups Present Their Ideas
-  - Learning Sessions Report Out on Key Topics and Ideas
+* Hacking Teams Present Their Open Source Projects 
+* Breakout Discussions Groups Present Their Ideas
+* Learning Sessions Report Out on Key Topics and Ideas
 
 ## 4:30PM - Discussion Forum
 
