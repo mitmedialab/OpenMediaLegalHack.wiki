@@ -1,8 +1,8 @@
 # MIT Open Music Legal Hackathon
 
-## Sunday, October 28, 2018 at 9:00am EST 
+## Sunday, October 28, 2018 | 9:00am EST | MIT Media Lab
 
-At the MIT hackathon, participants will get hands-on exposure to Endor’s proprietary Social Physics technology. To analyze big data from the music industry and generate new insights, participants will use part of Endor’s technology—creating new predictions based on Last.fm consumer behavior.  
+At the hackathon, participants will get hands-on exposure to Endor’s proprietary Social Physics technology. To analyze big data from the music industry and generate new insights, participants will use part of Endor’s technology—creating new predictions based on Last.fm consumer behavior.  
 
 Last.fm has kindly provided us with real-time consumer data. Participants will receive data on artists, songs, albums, transactions and users with the aim of creating new predictions.
 
