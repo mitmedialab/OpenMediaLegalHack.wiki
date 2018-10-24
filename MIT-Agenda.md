@@ -7,9 +7,9 @@
 
 > The exact timing of hacking projects, small group discussions and learning sessions are approximate and will occur based on the flow of the day.
 
-## 8:45AM - Doors Open
+## 8:30AM - Doors Open and Registration
 
-## 9:00AM - Convene and Registration
+## 9:00AM - Convene and Opening Remarks
 
 * Welcome and Opening Remarks
 * Overview of the Day
