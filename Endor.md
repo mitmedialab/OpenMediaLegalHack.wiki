@@ -23,7 +23,7 @@ Any OS which is UNIX based.
 
 `bash <(curl -s https://raw.githubusercontent.com/AthenaWisdom/standalone_scorer/master/bin/run.sh)`
 
-Open your device’s Terminal to run the bash script. Upon running the script, a docker image will be downloaded with a folder containing files. One of these files is a CSV file which you will work on.
+Open your device’s Terminal to run the bash script, from which the docker file is also pulled to your local device. Upon running the script, a docker file will be downloaded with a folder containing files. One of these files is a CSV file which you will work on.
 
 **(4) Retrieve data from the following public s3 bucket:** 
 
